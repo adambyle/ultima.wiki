@@ -1,8 +1,8 @@
-**Item refills** are an [event mechanic](Mechanic) in every game of [Ultima](Ultima) that determines when players receive [items](Item) other then at [spawn](Spawn). In some [game modes](Game_mode), item refills restore players' health to full capacity.
+**Item refills** are an [event mechanic](Mechanic) in every game of [Ultima](Ultima) that determines when players receive [items](Item) other then at [spawn](Spawn). In some [game modes](Game-mode), item refills restore players' health to full capacity.
 
 # Causes
 
-Item refills are not scheduled, but rather occur any time a player [dies](Death), be it to [another player](Death#Credited), to [themself](Death#Self_Destruct), or to an [unknown source](Death#Uncredited).
+Item refills are not scheduled, but rather occur any time a player [dies](Death), be it to [another player](Death#Credited), to [themself](Death#Self-destruct), or to an [unknown source](Death#Uncredited).
 
 Item refills do not occur in [Duels mode](Game_mode#Duels); instead, when a player dies, a new round begins.
 
