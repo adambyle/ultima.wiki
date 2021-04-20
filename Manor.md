@@ -21,7 +21,7 @@ Players get these items when they spawn and on [item refills](Item-refill). If a
 
 # Features
 
-![The *Manor* map](https://imgur.com/tpK6EzR.png)
+![The *Manor* map](https://i.imgur.com/tpK6EzR.png)
 
 *Manor* features a small room with two levels. One level is small and only occupies space in the center of the room. It has floating platforms between it and the spawn areas that players must jump across to reach it. The bottom floor is covered in obstacles and patches of soul sand. The border has stairs to slow the player but is not obscured with soul sand, and there are places to hide behind for players to shield themselves from arrows and hide for long enough to drink their potion.
 
