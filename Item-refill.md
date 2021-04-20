@@ -4,10 +4,10 @@
 
 Item refills are not scheduled, but rather occur any time a player [dies](Death), be it to [another player](Death#Credited), to [themself](Death#Self-destruct), or to an [unknown source](Death#Uncredited).
 
-Item refills do not occur in [Duels mode](Game_mode#Duels); instead, when a player dies, a new round begins.
+Item refills do not occur in [Duels mode](Game-mode#Duels); instead, when a player dies, a new round begins.
 
 # Effects
 
-Item refills cause all living players to regain certain map-specific items. In [Royale mode](Game_mode#Royale), all players regain all of their health
+Item refills cause all living players to regain certain map-specific items. In [Royale mode](Game-mode#Royale), all players regain all of their health
 
-In [Brawl mode](Game_mode#Brawl), only the player directly responsible for the death of the player in question regains health, and only 8 HP. Internally, however, this healing occurs independently of item refill.
+In [Brawl mode](Game-mode#Brawl), only the player directly responsible for the death of the player in question regains health, and only 8 HP. Internally, however, this healing occurs independently of item refill.
