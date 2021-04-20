@@ -14,7 +14,7 @@ Players are armed with these items throughout the entirety of the game:
 - Diamond Leggings
 - Diamond Boots
 
-Players get these items when they spawn and on [item refills](Item_refills). If any copies of the item were there before, they are first removed:
+Players get these items when they spawn and on [item refills](Item_refill). If any copies of the item were there before, they are first removed:
 
 - 16 Arrows
 - Potion of Healing (Healing II)
