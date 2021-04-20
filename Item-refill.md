@@ -1,4 +1,4 @@
-**Item refills** are an [event mechanic](Mechanic) in every game of [Ultima](Ultima) that determines when players receive [items](Item) other then at [spawn](Spawn). In some [game modes](Game-mode), item refills restore players' health to full capacity.
+**Item refills** are an [event mechanic](Mechanic) in every game of [Ultima](Ultima-Battle-Royale) that determines when players receive [items](Item) other then at [spawn](Spawn). In some [game modes](Game-mode), item refills restore players' health to full capacity.
 
 # Causes
 
