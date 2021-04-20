@@ -17,7 +17,7 @@ Players are armed with these items throughout the entirety of the game:
 Players get these items when they spawn and on [item refills](Item-refill). If any copies of the item were there before, they are first removed:
 
 - 16 Arrows
-- Potion of Healing (Healing II)
+- Potion of Healing (Instant Health II)
 
 # Features
 
