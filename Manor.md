@@ -1,8 +1,8 @@
-*Manor* is the first default map in Ultima. It features basic 1.9 combat with no special mechanics.
+***Manor*** is the first default map in [Ultima](Ultima-Battle-Royale). It features basic 1.9 combat with no special [mechanics](Mechanic).
 
 # Items
 
-Players are armed with these items throughout the entirety of the game:
+Players are armed with these [items](Item) throughout the entirety of the game:
 
 - Diamond Sword
 - Diamond Axe
