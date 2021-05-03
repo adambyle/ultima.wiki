@@ -1,1 +1,0 @@
-**Ultima Battle Royale** is a PvP game for small groups of around 2-8 players, designed, created, and coded by Adam Byle, or beegyfleeg. Ultima features multiple game modes whose mechanics are unique and specifically tailored for smaller friend groups, instead of large competitive groups of twenties of people. You can read more about Ultima's features on the `README.md`.
