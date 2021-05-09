@@ -1,4 +1,4 @@
-***Woodlands*** is the first default map in [Ultima](Ultima-Battle-Royale). It features quick Shield-less combat and strengthened archery combat.
+***Woodlands*** is the second default map in [Ultima](Ultima-Battle-Royale). It features quick Shield-less combat and strengthened archery combat.
 
 # Items
 
