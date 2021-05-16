@@ -10,7 +10,7 @@ The items given by refill are also given on spawn, but some other items are uniq
 
 # Effects
 
-Item refills cause all living players to regain certain map-specific items. In [Royale mode](Game-mode#Royale), all players regain all of their health
+Item refills cause all living players to regain certain map-specific items. In [Royale mode](Game-mode#Royale), all players regain all of their health.
 
 In [Brawl mode](Game-mode#Brawl), only the player directly responsible for the death of the player in question regains health, and only 8 HP. Internally, however, this healing occurs independently of item refill.
 
