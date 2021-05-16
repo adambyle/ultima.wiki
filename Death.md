@@ -1,0 +1,1 @@
+**Death** is an [event mechanic](Mechanic) in [Ultima].
