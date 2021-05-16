@@ -1,4 +1,4 @@
-A **Map** is an enclosed area set apart from others of its kind, where players engage in combat for the duration of one [round](Round). Maps are small in size according to [Ultima's](Ultima-Battle-Royale) goal to cater to smaller groups of players. Default maps are always exactly 31x31 including the walls, and they vary in height. Featured map designers are given more freedom in their creations, and many feature exotic level design.
+A **Map** is an enclosed area set apart from others of its kind, where players engage in combat for the duration of one [round](Round). Maps are small in size according to [Ultima's](Ultima) goal to cater to smaller groups of players. Default maps are always exactly 31x31 including the walls, and they vary in height. Featured map designers are given more freedom in their creations, and many feature exotic level design.
 
 Maps have four spots for players to [spawn](Spawn) at. These spawn areas are always located in the corners of the arena.
 
@@ -38,3 +38,4 @@ Below is a list of all maps in Ultima. Default maps are created and designed by 
 - [Avanto](Avanto) by Tucker Lawson
 - [Boxing Ring](Boxing-Ring) by Reed Aldridge
 - [Ancient Mines](Ancient-Mines) by Tucker Lawson
+- [Marooned](Marooned) by Reed Aldridge
