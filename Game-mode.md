@@ -18,7 +18,7 @@ Scoring works as follows:
 2) You earn 2 points for killing a player who *has* gotten a kill since they spawned.
 3) You earn an extra point (for a total of 3) if you were tethered to the player you killed (essentially getting revenge).
 4) When you die, you lose a point.
-5) If your death was [uncredited](Death#Uncredited), each other player gets a point, but cannot win the game because of this.
+5) If your death was uncredited, each other player gets a point, but cannot win the game because of this.
 
 When players spawn for the first time, they are worth 2 points, ignoring rule 1. Rule 3 follows the rules of the tether mechanic, meaning that if they die sometime after they kill you, they are no longer worth 3 points.
 
