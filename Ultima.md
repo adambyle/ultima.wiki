@@ -1,4 +1,4 @@
-**Ultima** is a PvP game for small groups of around 2-8 players, designed, created, and coded by Adam Byle, or beegyfleeg. Ultima features multiple game modes whose mechanics are unique and specifically tailored for smaller friend groups, instead of large competitive groups of twenties of people. You can read more about Ultima's features on the `README.md`.
+**Ultima** is a PvP game for small groups of around 2-8 players, designed, created, and coded by Adam Byle, or beegyfleeg. Ultima features multiple [game modes](Game mode) whose [mechanics](Mechanic) are unique and specifically tailored for smaller friend groups, instead of large competitive groups of twenties of people. You can read more about Ultima's features on the `README.md`.
 
 Many wonderful people have been a great help in creating this game. These people are listed below:
 
