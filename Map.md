@@ -35,7 +35,7 @@ Below is a list of all maps in Ultima. Default maps are created and designed by 
 
 - [Reflection](Reflection) by Jonathan Deiss
 - [Dracula's Castle](Draculas-Castle) by Reed Aldridge
-- [Avanto](Avanto) by Tucker Lawson
+- [Avanto](Avanto) by *TuckThuDuck*
 - [Boxing Ring](Boxing-Ring) by Reed Aldridge
-- [Ancient Mines](Ancient-Mines) by Tucker Lawson
+- [Ancient Mines](Ancient-Mines) by *TuckThuDuck*
 - [Marooned](Marooned) by Reed Aldridge
