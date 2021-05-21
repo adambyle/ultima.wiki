@@ -10,7 +10,7 @@ Players are armed with these [items](Item) throughout the entirety of the game:
 - Leather Tunic
 - Leather Pants
 - Iron Boots (Protection IV)
-- 8 Arrows
+- 12 Arrows
 
 Players get these items when they spawn and on [item refills](Item-refill). If any copies of the item were there before, they are first removed:
 
